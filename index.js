@@ -1,9 +1,11 @@
+import express from "express";
 //ORM for MySQL:
 import { Sequelize } from "sequelize";
 // to load environment variables from a .env file into process.env:
 import "dotenv/config";
 import { env } from "process";
 
+var app = express();
 console.log("Hello from your Node.js project!");
 
 // console.log(process.env); // Confirmed that 'dotenv' package is up and running.
